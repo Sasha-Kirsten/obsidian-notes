@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"67845b879c4c2626","x":-220,"y":-280,"width":400,"height":400,"type":"file","file":"Terraform in Jenkins.md"},
+		{"id":"0a6d01da31ed418b","x":160,"y":200,"width":400,"height":400,"type":"file","file":"Jenkins.md"},
+		{"id":"f69f2dc4c4471a9e","x":-480,"y":280,"width":400,"height":400,"type":"file","file":"Terraform.md"}
+	],
+	"edges":[
+		{"id":"2699a04f91fec059","fromNode":"f69f2dc4c4471a9e","fromSide":"top","toNode":"67845b879c4c2626","toSide":"left"},
+		{"id":"916493ff017fad21","fromNode":"0a6d01da31ed418b","fromSide":"top","toNode":"67845b879c4c2626","toSide":"right"}
+	]
+}

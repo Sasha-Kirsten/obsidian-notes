@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "b1ac0e2546bc2379",
+    "type": "split",
+    "children": [
+      {
+        "id": "1e30300a09dc31f0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "54ad7620a2863224",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Amazon EKS and `eksctl` — Kubernetes Orchestration Theory + Practical.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Amazon EKS and `eksctl` — Kubernetes Orchestration Theory + Practical"
+            }
+          }
+        ],
+        "stacked": true
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2c4dfff7c5bf35dd",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e446ede3ac31f0d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9eb5e360c30b841f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4152d20e86ce4b57",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b5fafad6a28d8610",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "37f3a3c6d321727a",
+    "type": "split",
+    "children": [
+      {
+        "id": "6c0fea6ee189b75f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6344bc1df26ec84a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Amazon EKS and `eksctl` — Kubernetes Orchestration Theory + Practical.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "5abdc883cfe3fdc2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Amazon EKS and `eksctl` — Kubernetes Orchestration Theory + Practical.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "40a606192d58cf01",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2562efaa3bf7bce8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ef6d3f2b4b99af26",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Amazon EKS and `eksctl` — Kubernetes Orchestration Theory + Practical.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "54ad7620a2863224",
+  "lastOpenFiles": [
+    "Kubernetes Container Orchestration — Theory and Practical.md",
+    "Amazon EKS and `eksctl` — Kubernetes Orchestration Theory + Practical.md",
+    "Cloud-Native and Cloud Infrastructure — DevOps Theory + Practical.md",
+    "Continuous Integration (CI), Theory and Practical.md",
+    "Container Theory and Pracitcal DevOps.md",
+    "Linux.md",
+    "Artifact Repository Manager.md",
+    "Untitled.base",
+    "Untitled.canvas",
+    "Jenkins.md",
+    "Terraform in Jenkins.md",
+    "Terraform.md",
+    "Map for Certified Kubernetes.canvas",
+    "Linux need for Kubernetes.md",
+    "Untitled 1.canvas",
+    "Untitled 2.canvas",
+    "Welcome.md",
+    "create a link.md"
+  ]
+}
