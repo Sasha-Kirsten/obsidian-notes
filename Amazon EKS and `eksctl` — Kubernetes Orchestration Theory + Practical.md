@@ -263,3 +263,240 @@ Elastic Container Repository (ECR):
 	-node typically pull via node IAM role permissions
 	-optional imagePullSecret pattern also works
 
+
+11)EKS CI/CD integration blueprint
+
+1. Build/test app in CI
+2. Build and scan image
+3. Push to ECR
+4. Update Kubernetes manifest/Helm values with immutable image tag/digest
+5. Deploy to EKS(dev)
+6. Run smoke tests
+7. Promote same image to staging/prod
+
+
+12)Example deployment manifest for EKS workloads
+
+```yaml
+
+apiVersion: apps/v1
+
+kind: Deployment
+
+metadata:
+
+name: myapp
+
+spec:
+
+replicas: 2
+
+selector:
+
+matchLabels:
+
+app: myapp
+
+template:
+
+metadata:
+
+labels:
+
+app: myapp
+
+spec:
+
+serviceAccountName: app-sa
+
+containers:
+
+- name: myapp
+
+image: <account-id>.dkr.ecr.eu-central-1.amazonaws.com/myapp:1.2.0
+
+ports:
+
+- containerPort: 8080
+
+readinessProbe:
+
+httpGet:
+
+path: /health
+
+port: 8080
+
+livenessProbe:
+
+httpGet:
+
+path: /health
+
+port: 8080
+
+resources:
+
+requests:
+
+cpu: "100m"
+
+memory: "128Mi"
+
+limits:
+
+cpu: "500m"
+
+memory: "512Mi"
+
+```
+
+13)Cost and reliability guidance
+
+### Cost hotspots in EKS labs
+
+- EKS control plane hourly cost
+
+- NAT gateway hourly + data processing
+
+- EC2 worker nodes
+
+- load balancers
+
+- CloudWatch logs
+
+  
+
+### Practical cost controls
+
+- use smallest viable node size in sandbox
+
+- single NAT gateway in learning envs
+
+- clean up load balancers and EBS leftovers
+
+- stop/delete non-prod clusters after demos
+
+  
+
+### Reliability controls
+
+- multi-AZ node groups
+
+- PodDisruptionBudgets
+
+- cluster autoscaler where needed
+
+- tested rollback strategy
+
+  
+
+---
+
+  
+
+## 14) Observability on EKS
+
+  
+
+Recommended baseline:
+
+- Prometheus + Alertmanager + Grafana
+
+- container insights / CloudWatch metrics logs
+
+- centralized app logs
+
+  
+
+High-value alerts:
+
+- node not ready
+
+- pod crashlooping
+
+- high API server latency
+
+- deployment rollout timeout
+
+  
+
+---
+
+  
+
+## 15) EKS troubleshooting runbook
+
+  
+
+When something fails:
+
+  
+
+1. Confirm kube context:
+
+```bash
+
+kubectl config current-context
+
+```
+
+2. Check nodes and core pods:
+
+```bash
+
+kubectl get nodes
+
+kubectl get pods -A
+
+```
+
+3. Inspect workload:
+
+```bash
+
+kubectl describe pod <pod> -n <ns>
+
+kubectl logs <pod> -n <ns>
+
+```
+
+4. Check image pull issues (`ImagePullBackOff`) and registry auth.
+
+5. Verify service selectors/endpoints:
+
+```bash
+
+kubectl get svc,endpoints -n <ns>
+
+```
+
+6. Check AWS-side resources (ELB, SG rules, subnets).
+
+  
+
+---
+
+  
+
+## 16) Security hardening checklist for EKS
+
+  
+
+- [ ] private cluster endpoint or restricted CIDRs
+
+- [ ] least-privilege IAM roles (cluster/node/workload)
+
+- [ ] IRSA for workloads
+
+- [ ] no static cloud keys in manifests
+
+- [ ] image scanning + signed images where possible
+
+- [ ] Kubernetes RBAC least privilege
+
+- [ ] NetworkPolicies for east-west traffic control
+
+- [ ] secrets via AWS Secrets Manager/External Secrets or equivalent
+
+- [ ] audit/API/authenticator logs enabled
