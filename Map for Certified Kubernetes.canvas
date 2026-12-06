@@ -1,9 +1,0 @@
-{
-	"nodes":[
-		{"id":"2dcfd7539b6caf2b","type":"file","file":"Linux.md","x":160,"y":-20,"width":240,"height":240},
-		{"id":"271b42344ad4b4ba","x":80,"y":360,"width":400,"height":400,"type":"file","file":"Linux need for Kubernetes.md"}
-	],
-	"edges":[
-		{"id":"45ea03e2915606ec","fromNode":"2dcfd7539b6caf2b","fromSide":"bottom","toNode":"271b42344ad4b4ba","toSide":"top"}
-	]
-}

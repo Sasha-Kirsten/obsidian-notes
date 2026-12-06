@@ -4,42 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "1e30300a09dc31f0",
+        "id": "caee2bc3018fa7ea",
         "type": "tabs",
         "children": [
           {
-            "id": "75a5a236ae1a729f",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Untitled.canvas",
-                "viewState": {
-                  "x": 40,
-                  "y": 200,
-                  "zoom": -1.191204543583181
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Untitled"
-            }
-          },
-          {
-            "id": "8eed730206f9a580",
+            "id": "9952615e8dada4fe",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Prometheus, Observability, Tracing, and Aggregation — Theory + Practical.md",
+                "file": "Linux/Linux need for Kubernetes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Prometheus, Observability, Tracing, and Aggregation — Theory + Practical"
+              "title": "Linux need for Kubernetes"
             }
           }
         ],
-        "currentTab": 1,
         "stacked": true
       }
     ],
@@ -118,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Prometheus, Observability, Tracing, and Aggregation — Theory + Practical.md",
+                "file": "Linux/Linux need for Kubernetes.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -137,7 +119,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Prometheus, Observability, Tracing, and Aggregation — Theory + Practical.md",
+                "file": "Linux/Linux need for Kubernetes.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -180,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Prometheus, Observability, Tracing, and Aggregation — Theory + Practical.md",
+                "file": "Linux/Linux need for Kubernetes.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -209,30 +191,35 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "8eed730206f9a580",
+  "active": "9952615e8dada4fe",
   "lastOpenFiles": [
     "Untitled.canvas",
+    "Infrastructure as Code, Terraform/Terraform.md",
+    "Infrastructure as Code, Terraform",
+    "Topics.base",
+    "Infrastructure as Code, Terraform/Infrastructure as Code (IaC) and Terraform — Theory + Practical.md",
+    "Linux/Linux.md",
+    "Continouse Integration",
+    "Orchestration tool, Kubernetes",
+    "Linux",
+    "Linux/Linux need for Kubernetes.md",
+    "Orchestration tool, Kubernetes/Map for Certified Kubernetes.canvas",
     "Prometheus, Observability, Tracing, and Aggregation — Theory + Practical.md",
-    "Untitled.base",
-    "Untitled 1.md",
-    "Ansible and Configuration as Code — Theory + Practical.md",
-    "Infrastructure as Code (IaC) and Terraform — Theory + Practical.md",
-    "Amazon EKS and `eksctl` — Kubernetes Orchestration Theory + Practical.md",
+    "Continouse Integration/Terraform in Jenkins.md",
+    "Welcome.md",
     "README.md",
-    "Kubernetes Container Orchestration — Theory and Practical.md",
+    "file:/Users/aleksanderkirsten/Downloads/JobMagnetOS_Advanced_Manual_Prompt.md",
+    "Untitled 1.md",
+    "Continouse Integration/Ansible and Configuration as Code — Theory + Practical.md",
+    "Orchestration tool, Kubernetes/Amazon EKS and `eksctl` — Kubernetes Orchestration Theory + Practical.md",
+    "Orchestration tool, Kubernetes/Kubernetes Container Orchestration — Theory and Practical.md",
     "Cloud-Native and Cloud Infrastructure — DevOps Theory + Practical.md",
-    "Continuous Integration (CI), Theory and Practical.md",
-    "Container Theory and Pracitcal DevOps.md",
-    "Linux.md",
-    "Artifact Repository Manager.md",
-    "Jenkins.md",
-    "Terraform in Jenkins.md",
-    "Terraform.md",
-    "Map for Certified Kubernetes.canvas",
-    "Linux need for Kubernetes.md",
+    "Continouse Integration/Continuous Integration (CI), Theory and Practical.md",
+    "Orchestration tool, Kubernetes/Container Theory and Pracitcal DevOps.md",
+    "Continouse Integration/Artifact Repository Manager.md",
+    "Continouse Integration/Jenkins.md",
     "Untitled 1.canvas",
     "Untitled 2.canvas",
-    "Welcome.md",
     "create a link.md"
   ]
 }
