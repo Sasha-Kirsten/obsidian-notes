@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Continouse Integration/Ansible and Configuration as Code — Theory + Practical.md",
+                "file": "Linux/Linux need for Kubernetes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ansible and Configuration as Code — Theory + Practical"
+              "title": "Linux need for Kubernetes"
             }
           }
         ],
@@ -100,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Continouse Integration/Ansible and Configuration as Code — Theory + Practical.md",
+                "file": "Linux/Linux need for Kubernetes.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +119,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Continouse Integration/Ansible and Configuration as Code — Theory + Practical.md",
+                "file": "Linux/Linux need for Kubernetes.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Continouse Integration/Ansible and Configuration as Code — Theory + Practical.md",
+                "file": "Linux/Linux need for Kubernetes.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -193,6 +193,7 @@
   },
   "active": "9952615e8dada4fe",
   "lastOpenFiles": [
+    "Continouse Integration/Ansible and Configuration as Code — Theory + Practical.md",
     "Linux/Linux.md",
     "Linux/Linux need for Kubernetes.md",
     "Untitled.canvas",
@@ -210,7 +211,6 @@
     "README.md",
     "file:/Users/aleksanderkirsten/Downloads/JobMagnetOS_Advanced_Manual_Prompt.md",
     "Untitled 1.md",
-    "Continouse Integration/Ansible and Configuration as Code — Theory + Practical.md",
     "Orchestration tool, Kubernetes/Amazon EKS and `eksctl` — Kubernetes Orchestration Theory + Practical.md",
     "Orchestration tool, Kubernetes/Kubernetes Container Orchestration — Theory and Practical.md",
     "Cloud-Native and Cloud Infrastructure — DevOps Theory + Practical.md",

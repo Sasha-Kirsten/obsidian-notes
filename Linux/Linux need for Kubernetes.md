@@ -6,6 +6,7 @@ For instance, "kubectl create pod nginx --image=nginx --dry-run=client -o yaml >
 Another examples is that we use vi: sudo vi pod_nginx.yaml. We use vi to edit the pod yaml file, and use kubectl to accept the new changes in the pod yaml file. 
 
 
+The more examples of linux commands you need to know for Kubernetes:
 
 
 
