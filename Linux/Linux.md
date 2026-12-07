@@ -7,7 +7,7 @@ What is Linux
 
 Linux Commands:
 
-whoami ->
+whoami -> which user is current being used on the Linux system
 
 cd /path -> move directory
 
