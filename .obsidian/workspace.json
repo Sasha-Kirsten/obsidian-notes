@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a621117ef1aae561",
+            "id": "4fcb04175c87fe82",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linux/Linux for File system.md",
+                "file": "Linux/Linux for Viewing & Manipulating Files.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Linux for File system"
+              "title": "Linux for Viewing & Manipulating Files"
             }
           }
         ],
@@ -101,7 +101,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Linux/Linux for File system.md",
+                "file": "Linux/Linux for Viewing & Manipulating Files.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -120,7 +120,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Linux/Linux for File system.md",
+                "file": "Linux/Linux for Viewing & Manipulating Files.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -163,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Linux/Linux for File system.md",
+                "file": "Linux/Linux for Viewing & Manipulating Files.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -192,10 +192,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "a621117ef1aae561",
+  "active": "4fcb04175c87fe82",
   "lastOpenFiles": [
-    "Linux/Linux for software install.md",
     "Linux/Linux for File system.md",
+    "Linux/Linux for Viewing & Manipulating Files.md",
+    "Linux/Linux for software install.md",
     "Linux/Linux.md",
     "Prometheus, Observability, Tracing, and Aggregation — Theory + Practical.md",
     "Untitled 2.canvas",
