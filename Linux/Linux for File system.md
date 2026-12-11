@@ -66,4 +66,51 @@ bin  dev home lib64  mnt  proc run
 	4) Move and Rename Files
 		Command: "mv notes.txt documents/"
 	5) Delete Files
-	
+		Command: rm notes.txt, deletes notes.txt. No confirmation. No trash can. Gone.
+		Command: rm -i notes.txt. Prompts for confirmation before deleting.
+		Command: rm -r projects/. Deletes a directory and everything in it recursively.
+
+		Dangerous Command: rm -rf /
+
+5) Finding Things
+	1) Find Files by Name
+		Command: find /home -name "*.txt". Find all .txt files under /home
+		Command: find . -name "config". Find files named "config" starting from current directory (.)
+		Command: find /etc -name "*.conf". Find all .conf files in /etc.
+	2) Find by type
+		Command: find /var -type d -name "log" Find directories (-type d) named "log"
+		Command: find ~ -type f -name "*.sh" Find files (-type f) ending in .sh
+	3) Find by Size
+		Command: find /var/log -size +10M. Find files larger than 10 megabytes.
+	4) Locate (Faster but Less Current)
+		Command: locate filename
+	5) Which: Find Command Location
+	6) Command -v: The Portable Way
+			Command: command -v mkdir
+			Output: /usr/bin/mkdir
+
+			Command: command -v cd 
+			Output: cd
+
+	7) Type: What Kind of Command
+		Command: type mkdir
+		Output: mkdir is /usr/bin/mkdir
+
+		Command: type cd 
+		Output: cd is a shell builtin
+6) Getting Help
+	1) The man command
+		Command: man ls
+	2) Man page Sections
+		Command: man passwd
+		Command: man 5 passwd
+	3) Searching Man pages
+		Command: man -k copy
+		Command: man -k "file system"
+	4) The help command
+		command: help cd
+	5) The --help Flag
+		Command: ls --help
+		Command: mkdir --help
+
+		
