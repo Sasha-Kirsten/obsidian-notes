@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "4fcb04175c87fe82",
+            "id": "2b343bf25731599f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linux/Linux for Viewing & Manipulating Files.md",
+                "file": "Linux/Linux for Users, Groups & Permissions.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Linux for Viewing & Manipulating Files"
+              "title": "Linux for Users, Groups & Permissions"
             }
           }
         ],
@@ -101,7 +101,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Linux/Linux for Viewing & Manipulating Files.md",
+                "file": "Linux/Linux for Users, Groups & Permissions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -120,7 +120,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Linux/Linux for Viewing & Manipulating Files.md",
+                "file": "Linux/Linux for Users, Groups & Permissions.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -163,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Linux/Linux for Viewing & Manipulating Files.md",
+                "file": "Linux/Linux for Users, Groups & Permissions.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -192,10 +192,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "4fcb04175c87fe82",
+  "active": "2b343bf25731599f",
   "lastOpenFiles": [
-    "Linux/Linux for File system.md",
     "Linux/Linux for Viewing & Manipulating Files.md",
+    "Linux/Linux for Users, Groups & Permissions.md",
+    "Linux/Linux for File system.md",
     "Linux/Linux for software install.md",
     "Linux/Linux.md",
     "Prometheus, Observability, Tracing, and Aggregation — Theory + Practical.md",

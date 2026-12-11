@@ -45,5 +45,34 @@
 		Command: grep -B 2 -A 2 "error" /var/log/syslog
 	9) Basic Regular Expressions
 		grep supports patterns, not just literal text:
-			grep "^root" /etc/passwd
-	
+		1) Command: grep "^root" /etc/passwd. This special character "^" means "start with." Find lines starting with "root". 
+		2) Command: grep "bash$" /etc/passwd. $ means "end with". Find lines ending with "bash".
+		3) Command: grep "user[0-9]" /etc/passwd. "[0-9]" matches any digit. Find "user0", "user1", etc.
+	10) Combine with Pipes
+		1) Command: cat /var/log/syslog | grep "error". The same result as grep "error" /var/log/syslog. 
+3) File Information
+	What Type of File is This?
+	1) Command: file /bin/ls. The result would the same as grep "error" /var/log/syslog.
+		Output: /bin/ls: ELF 64-bit LSB pie executable, x86-64 ...
+	2) Command: file /etc/passwd. 
+		Output: /etc/passwd: ASCII text
+	3) file /var/log/syslog. file examines the content to determine the file type. It doesn't rely on extensions.
+	4) Detailed File Information
+		Command: stat /etc/passwd
+	5) Count Words, Lines, Characters
+		Command: wc /etc/passwd
+		Output: 32 lines, 54 words, 1842 characters.
+		Command: wc -l /etc/passwd
+		Command: wc -w /etc/passwd
+		Command: wc -c /etc/passwd
+	6) How Big is this Directory
+		1) Command: du -sh /var/log
+		2) Command: du -sh /home/*
+		3) du -h --max-depth=1 /var
+	7) How much Disk Space is Free?
+		1) Command: df -h
+			Output: 
+			Filesystem      Size  Used Avail Use% Mounted on
+			/dev/sda1        20G  4.2G   15G  22% /
+			tmpfs           994M     0  994M   0% /dev/shm
+		2) Command: df -h	
