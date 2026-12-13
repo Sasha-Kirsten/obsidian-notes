@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "KCNA/Container Orchestration - Security/Cluster Roles.md",
+                "file": "KCNA/Kubernetes Resources/Kubernetes Namespaces.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cluster Roles"
+              "title": "Kubernetes Namespaces"
             }
           }
         ],
@@ -100,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "KCNA/Container Orchestration - Security/Cluster Roles.md",
+                "file": "KCNA/Kubernetes Resources/Kubernetes Namespaces.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +119,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "KCNA/Container Orchestration - Security/Cluster Roles.md",
+                "file": "KCNA/Kubernetes Resources/Kubernetes Namespaces.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "KCNA/Container Orchestration - Security/Cluster Roles.md",
+                "file": "KCNA/Kubernetes Resources/Kubernetes Namespaces.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -193,44 +193,45 @@
   },
   "active": "f880f4bd55704cc5",
   "lastOpenFiles": [
-    "KCNA/Container Orchestration - Security/Role Based Access Controls.md",
-    "KCNA/Container Orchestration - Security/Cluster Roles.md",
-    "KCNA/Container Orchestration - Security/Authorization.md",
-    "KCNA/Container Orchestration - Security/API Groups.md",
-    "KCNA/Container Orchestration - Security/KubeConfig.md",
-    "KCNA/Container Orchestration - Security/TLS in Kubernetes Certificate Creation.md",
-    "KCNA/Container Orchestration - Security/Authentication.md",
-    "KCNA/Container Orchestration - Security/Security Kubernetes Security Primitives.md",
-    "KCNA/Scheduling/Configuring Kubernetes Scheduler Profiles.md",
+    "KCNA/Kubernetes Resources/Kubectl Apply Command.md",
+    "KCNA/Kubernetes Resources/Kubernetes Namespaces.md",
+    "KCNA/Kubernetes Resources/Kubectl Explain Command.md",
+    "KCNA/Kubernetes Resources/Imperative vs Declarative.md",
+    "KCNA/Kubernetes Resources/Demo Deployments Rolling Updates and Rollbacks.md",
+    "KCNA/Kubernetes Resources/Deployments Rolling Updates and Rollbacks.md",
+    "KCNA/Kubernetes Resources/Demo Deployments.md",
+    "KCNA/Kubernetes Resources/Deployments.md",
+    "KCNA/Kubernetes Resources/Demo ReplicaSets.md",
+    "KCNA/Kubernetes Resources/ReplicaSets.md",
+    "KCNA/Kubernetes Resources/Demo Pods with YAML.md",
+    "KCNA/Kubernetes Resources/Pods with YAML.md",
+    "KCNA/Kubernetes Resources/Demo Pods.md",
+    "KCNA/Kubernetes Resources/Recap Pods.md",
+    "KCNA/Cloud Native Delivery Application/ArgoCD.md",
+    "KCNA/Cloud Native Delivery Application/Git Repositories Dockerfile and Application Walkthrough.md",
+    "KCNA/Cloud Native Delivery Application/CICD with GitOps.md",
+    "KCNA/Cloud Native Delivery Application/Push vs Pull based Deployments.md",
+    "KCNA/Cloud Native Delivery Application/GitOps Principles.md",
+    "KCNA/Cloud Native Delivery Application/What is GitOps?.md",
+    "KCNA/Cloud Native Delivery Application/Application Delivery Fundamentals.md",
+    "KCNA/Cloud Native Observatory/Cost Management.md",
+    "KCNA/Cloud Native Delivery Application",
+    "KCNA/Cloud Native Observatory/Prometheus Monitoring Kubernetes.md",
+    "KCNA/Cloud Native Observatory/Prometheus Monitoring Containers.md",
+    "KCNA/Cloud Native Observatory/Prometheus Metrics.md",
+    "KCNA/Cloud Native Observatory/Prometheus Configuration.md",
+    "KCNA/Cloud Native Observatory",
+    "KCNA/Cloud Native Architecture",
+    "KCNA/Container Orchestration - Storage",
+    "KCNA/Container Orchestration - Service Mesh",
+    "KCNA/Container Orchestration- Networking",
     "KCNA/Container Orchestration - Security",
-    "KCNA/Scheduling/Multiple Schedulers.md",
-    "KCNA/Scheduling/Static Pods.md",
-    "KCNA/Scheduling/DaemonSets.md",
-    "KCNA/Scheduling/Resource Requirements.md",
-    "KCNA/Scheduling/Taints and Tolerations VS Node Affinity.md",
-    "KCNA/Scheduling/Node Affinity.md",
-    "KCNA/Scheduling/Node Selectors.md",
-    "KCNA/Scheduling/Taints and Tolerations.md",
-    "KCNA/Scheduling/Labels and Selectors.md",
-    "KCNA/Scheduling/Manual Scheduling.md",
-    "KCNA/Kubernetes Resources/Untitled.md",
     "KCNA/Scheduling",
     "KCNA/Kubernetes Resources",
     "KCNA",
-    "Linux for InputOutput & Pipes.md",
-    "Linux/Linux for Vi(m) Basics.md",
-    "Linux/Linux for Users, Groups & Permissions.md",
-    "Linux/Linux for Viewing & Manipulating Files.md",
-    "Linux/Linux for File system.md",
-    "Linux/Linux for software install.md",
     "Untitled 2.canvas",
     "Untitled 1.canvas",
     "Untitled.canvas",
-    "Infrastructure as Code, Terraform",
-    "Topics.base",
-    "Continouse Integration",
-    "Orchestration tool, Kubernetes",
-    "Linux",
     "Orchestration tool, Kubernetes/Map for Certified Kubernetes.canvas"
   ]
 }
