@@ -75,3 +75,7 @@
 			/dev/sda1        20G  4.2G   15G  22% /
 			tmpfs           994M     0  994M   0% /dev/shm
 		2) Command: df -h	
+			Output:
+			Filesystem      Size  Used Avail Use% Mounted on
+			/dev/sda1        20G  4.2G   15G  22% /
+			tmpfs           994M     0  994M   0% /dev/shm

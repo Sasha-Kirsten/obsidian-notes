@@ -112,5 +112,12 @@ bin  dev home lib64  mnt  proc run
 	5) The --help Flag
 		Command: ls --help
 		Command: mkdir --help
-
+	6) When to Use Which
+		SituationUseFull documentation for a command man command. Shell builtin (cd, type, help, etc) help command Quick reminder of options command --help. Do not know the command name man -k keyword.
+	7) Practice
+		Try these:
+		man find          # The find command has many options
+		help read         # read is a bash builtin
+		grep --help       # Quick overview of grep options
+		man -k permission # Find commands related to permissions
 		
