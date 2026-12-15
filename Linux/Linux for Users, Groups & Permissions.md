@@ -32,8 +32,6 @@
 		chmod o-r file.txt     # Remove read for others
 		chmod a+r file.txt     # Add read for all (a = all)
 		chmod u+rwx file.txt   # Add read, write, execute for user
-
-
 		Common combinations: 
 		chmod 755 script.sh    # rwxr-xr-x (executable by all)
 		chmod 644 file.txt     # rw-r--r-- (readable by all)
@@ -75,7 +73,6 @@
 		Command: sudo apt update ##Update packages (needs root)
 		Command: sudo vi /etc/hosts ##Edit system file (needs root)
 		Command: sudo cat /tmp/shadow ##View passwords file (needs root)
-
 	4) Sudo Timeout
 		After entering your password, sudo remembers for few minutes. You won't be asked again immediately.
 		To force sudo to forget:
