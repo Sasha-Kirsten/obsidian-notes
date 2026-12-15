@@ -1,5 +1,4 @@
 
-
 1) Viewing File Contents
 	1) Display Entire File: cat
 		Output: cato

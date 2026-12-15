@@ -85,10 +85,11 @@
 			Bob
 			Bob
 			Charlie
-		Command: sort -r names.txt
-		Output: Reverse sort (Z to A)
-		Command: du -h /var/log/* 2> /dev/null | sort -h
-		Sort by human-readable sizes (K, M, G). The -n flag sorts numerically if you have plain numbers.
+			
+			Command: sort -r names.txt
+			Output: Reverse sort (Z to A)
+			Command: du -h /var/log/* 2> /dev/null | sort -h
+			Sort by human-readable sizes (K, M, G). The -n flag sorts numerically if you have plain numbers.
 		3) uniq - Removes Duplicates
 			Command: sort names.txt | uniq
 			Removes adjacent duplicates. Usually used with sort first.

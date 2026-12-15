@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linux/Linux for InputOutput & Pipes.md",
+                "file": "KCNA/Kubernetes Resources/Demo Deployments.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Linux for InputOutput & Pipes"
+              "title": "Demo Deployments"
             }
           }
         ],
@@ -100,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Linux/Linux for InputOutput & Pipes.md",
+                "file": "KCNA/Kubernetes Resources/Demo Deployments.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +119,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Linux/Linux for InputOutput & Pipes.md",
+                "file": "KCNA/Kubernetes Resources/Demo Deployments.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Linux/Linux for InputOutput & Pipes.md",
+                "file": "KCNA/Kubernetes Resources/Demo Deployments.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -193,13 +193,14 @@
   },
   "active": "a4c145c76db5120a",
   "lastOpenFiles": [
-    "Linux/Linux for Processes - Work in Progress.md",
-    "Linux/Linux for Software Install.md",
-    "Linux/Linux for Users, Groups & Permissions.md",
-    "Linux/Linux for Vi(m) Basics.md",
-    "Linux/Linux for Viewing & Manipulating Files.md",
     "Linux/Linux for File system.md",
+    "Linux/Linux need for Kubernetes.md",
+    "Linux/Linux for Users, Groups & Permissions.md",
+    "Linux/Linux for Viewing & Manipulating Files.md",
+    "Linux/Linux for Software Install.md",
+    "Linux/Linux for Processes - Work in Progress.md",
     "Linux/Linux for InputOutput & Pipes.md",
+    "Linux/Linux for Vi(m) Basics.md",
     "Linux/Linux.md",
     "KCNA/Kubernetes Resources/Kubernetes Namespaces.md",
     "KCNA/Kubernetes Resources/Kubectl Apply Command.md",
@@ -218,7 +219,6 @@
     "KCNA/Cloud Native Delivery Application/ArgoCD.md",
     "KCNA/Cloud Native Delivery Application/Git Repositories Dockerfile and Application Walkthrough.md",
     "KCNA/Cloud Native Delivery Application/CICD with GitOps.md",
-    "KCNA/Cloud Native Delivery Application/Push vs Pull based Deployments.md",
     "KCNA/Cloud Native Delivery Application",
     "KCNA/Cloud Native Observatory",
     "KCNA/Cloud Native Architecture",
