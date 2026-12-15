@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linux/Linux for Processes.md",
+                "file": "Linux/Linux for Vi(m) Basics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Linux for Processes"
+              "title": "Linux for Vi(m) Basics"
             }
           }
         ],
@@ -100,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Linux/Linux for Processes.md",
+                "file": "Linux/Linux for Vi(m) Basics.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +119,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Linux/Linux for Processes.md",
+                "file": "Linux/Linux for Vi(m) Basics.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Linux/Linux for Processes.md",
+                "file": "Linux/Linux for Vi(m) Basics.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,10 +191,14 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "9eb5e360c30b841f",
+  "active": "a4c145c76db5120a",
   "lastOpenFiles": [
+    "Linux/Linux for Viewing & Manipulating Files.md",
+    "Linux/Linux for File system.md",
     "Linux/Linux for InputOutput & Pipes.md",
-    "Linux/Linux for Processes.md",
+    "Linux/Linux for Software Install.md",
+    "Linux/Linux.md",
+    "Linux/Linux for Processes - Work in Progress.md",
     "KCNA/Kubernetes Resources/Kubernetes Namespaces.md",
     "KCNA/Kubernetes Resources/Kubectl Apply Command.md",
     "KCNA/Kubernetes Resources/Kubectl Explain Command.md",
@@ -215,11 +219,7 @@
     "KCNA/Cloud Native Delivery Application/Push vs Pull based Deployments.md",
     "KCNA/Cloud Native Delivery Application/GitOps Principles.md",
     "KCNA/Cloud Native Delivery Application/What is GitOps?.md",
-    "KCNA/Cloud Native Delivery Application/Application Delivery Fundamentals.md",
-    "KCNA/Cloud Native Observatory/Cost Management.md",
     "KCNA/Cloud Native Delivery Application",
-    "KCNA/Cloud Native Observatory/Prometheus Monitoring Kubernetes.md",
-    "KCNA/Cloud Native Observatory/Prometheus Monitoring Containers.md",
     "KCNA/Cloud Native Observatory",
     "KCNA/Cloud Native Architecture",
     "KCNA/Container Orchestration - Storage",
