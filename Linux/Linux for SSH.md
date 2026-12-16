@@ -109,4 +109,62 @@
 			You'll enter your password once. After this, you can log in without a password.
 			Manual method (if `ssh-copy-id` isn’t available):
 			Command: cat ~/.ssh/id_ed25519.pub | ssh user@192.168.100.71 "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"
-			
+		5) Verify Key Authentication is Working
+			After copying your key, verify it is actually being used. 
+			Use verbose mode: ssh -v user@192.168.100.71
+			Look for these lines in the output: 
+			debug1: Authentications that can continue: publickey,password
+			debug1: Offering public key: /home/user/.ssh/id_ed25519 ED25519
+			debug1: Server accepts key: /home/user/.ssh/id_ed25519 ED25519
+			debug1: Authentication succeeded (publickey).
+			The key lines are:
+			- Offering public key - SSH is trying your key
+			- Server accepts key - The server recognized your public key
+			- Authentication succeeded (publickey) - You are in the your key, not password.
+			If you see Authenication suceeded (password) instead, your key is not set up correctly.
+		6) Disable Password Authenication
+			Once key authentication works, disable password login for better security. 
+			This prevents brute force attacks.
+			On the server (the machine you SSH into): 
+			Command: sudo vi /etc/ssh/sshd_config
+			Find and change these lines:
+			*PasswordAuthentication no*
+			*PubkeyAuthentication yes*
+			If the lines have # at the start, remove the # to uncomment them.
+			Restart the SSH service:
+			Command: sudo systemctl restart sshd
+
+			Test before disconnecting: Open a new terminal and verify you can still connect:
+			Command: ssh user@192.168.100.71
+			If key auth fails now, you will be locked out. That is why you test with a separate connection while keeping your current session open.
+			You can also test with the following command:
+			# To test for password authentication
+			Command: sudo sshd -T | grep -i passwordauthentication 
+		7) SSH Config File
+			Create ~/.ssh/config
+			Command: vi ~/.ssh/config
+			Add: 
+				Host cato
+				    HostName 192.168.100.71
+				    User yourusername
+				    IdentityFile ~/.ssh/id_ed25519
+			Now instead of: 
+			Command: ssh yourusername@192.168.1.105
+			You just type: 
+			Command: ssh cato
+			Set proper permissions:
+			Command: chmod 600 ~/.ssh/config
+		8) Copy Files: scp
+			Command: scp file.txt user@server:/home/user/
+			Copy local file to remote server.
+			Command: scp user@server:/var/log/syslog ./
+			Copy remote file to local directory.
+			Command: scp -r directory/ user@server:/home/user/
+
+			Copy a directory recursively.
+			SSH Best Practices:
+			1. Use keys, not passwords - Disable password auth if possible
+			2. Use a passphrase - Protects your key if someone gets the file
+			3. Use the config file - Simpler commands, fewer mistakes
+			4. Keep private keys private - Never share, never commit to git.
+
