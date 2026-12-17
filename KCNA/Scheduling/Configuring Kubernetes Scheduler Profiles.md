@@ -4,11 +4,7 @@
 
 In this article, we explore scheduler profiles and the inner workings of the Kubernetes scheduler using a practical example where a Pod is scheduled to one of four nodes in a Kubernetes cluster.
 
-  
-
 ## Pod Definition Example
-
-  
 
 Below is an example of a Pod definition file. This Pod requires 10 CPU units and will only be scheduled on a node that meets or exceeds that capacity.
 
@@ -17,29 +13,17 @@ Below is an example of a Pod definition file. This Pod requires 10 CPU units and
 ```yaml theme={null}
 
 apiVersion: v1
-
 kind: Pod
-
 metadata:
-
   name: simple-webapp-color
-
 spec:
-
   priorityClassName: high-priority
-
   containers:
-
     - name: simple-webapp-color
-
       image: simple-webapp-color
-
       resources:
-
         requests:
-
           memory: "1Gi"
-
           cpu: 10
 
 ```
@@ -53,17 +37,11 @@ Each node in the cluster has a defined amount of available CPU. As Pods are crea
 ```yaml theme={null}
 
 apiVersion: scheduling.k8s.io/v1
-
 kind: PriorityClass
-
 metadata:
-
   name: high-priority
-
 value: 1000000
-
 globalDefault: false
-
 description: "This priority class should be used for XYZ service pods only."
 
 ```

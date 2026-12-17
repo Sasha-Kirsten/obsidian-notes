@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "KCNA/Scheduling/Manual Scheduling.md",
+                "file": "KCNA/Scheduling/DaemonSets.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Manual Scheduling"
+              "title": "DaemonSets"
             }
           }
         ],
@@ -100,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "KCNA/Scheduling/Manual Scheduling.md",
+                "file": "KCNA/Scheduling/DaemonSets.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +119,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "KCNA/Scheduling/Manual Scheduling.md",
+                "file": "KCNA/Scheduling/DaemonSets.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "KCNA/Scheduling/Manual Scheduling.md",
+                "file": "KCNA/Scheduling/DaemonSets.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -193,6 +193,10 @@
   },
   "active": "ef395b29ddba59c7",
   "lastOpenFiles": [
+    "KCNA/Scheduling/Configuring Kubernetes Scheduler Profiles.md",
+    "KCNA/Scheduling/Resource Requirements.md",
+    "KCNA/Scheduling/Labels and Selectors.md",
+    "KCNA/Scheduling/Manual Scheduling.md",
     "KCNA/Kubernetes Resources/Demo Deployments Rolling Updates and Rollbacks.md",
     "KCNA/Kubernetes Resources/Deployments Rolling Updates and Rollbacks.md",
     "KCNA/Kubernetes Resources/Demo Deployments.md",
@@ -216,10 +220,6 @@
     "KCNA/Kubernetes Resources/Imperative vs Declarative.md",
     "KCNA/Kubernetes Resources/Kubectl Apply Command.md",
     "KCNA/Kubernetes Resources/Kubectl Explain Command.md",
-    "KCNA/Kubernetes Resources/Pods with YAML.md",
-    "KCNA/Kubernetes Resources/Demo Pods with YAML.md",
-    "KCNA/Kubernetes Resources/Demo Pods.md",
-    "Linux/Linux need for Kubernetes.md",
     "KCNA/Cloud Native Delivery Application",
     "KCNA/Cloud Native Observatory",
     "KCNA/Cloud Native Architecture",

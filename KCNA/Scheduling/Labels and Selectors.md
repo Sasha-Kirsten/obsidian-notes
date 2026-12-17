@@ -41,29 +41,18 @@ In a Pod definition file, labels are defined under the metadata section. Below i
 ```yaml theme={null}
 
 apiVersion: v1
-
 kind: Pod
-
 metadata:
-
   name: simple-webapp
-
   labels:
-
     app: App1
-
     function: Front-end
 
 spec:
-
   containers:
-
     - name: simple-webapp
-
       image: simple-webapp
-
       ports:
-
         - containerPort: 8080
 
 ```
@@ -119,41 +108,26 @@ apiVersion: apps/v1
 kind: ReplicaSet
 
 metadata:
-
   name: simple-webapp
-
   labels:
-
     app: App1
-
     function: Front-end
 
 spec:
-
   replicas: 3
-
   selector:
-
     matchLabels:
-
       app: App1
 
   template:
-
     metadata:
-
       labels:
-
         app: App1
-
         function: Front-end
 
     spec:
-
       containers:
-
       - name: simple-webapp
-
         image: simple-webapp
 
 ```
@@ -170,11 +144,7 @@ This principle also applies to other Kubernetes objects like Services. When a Se
 
 ## Annotations in Kubernetes
 
-  
-
 While labels and selectors are used for grouping and filtering, annotations offer a way to attach non-identifying metadata to objects for informational purposes. Annotations might include details about the build version, contact information, or other integration data.
-
-  
 
 For example, consider the following ReplicaSet definition that includes an annotation:
 
@@ -183,58 +153,36 @@ For example, consider the following ReplicaSet definition that includes an annot
 ```yaml theme={null}
 
 apiVersion: apps/v1
-
 kind: ReplicaSet
 
 metadata:
-
   name: simple-webapp
-
   labels:
-
     app: App1
-
     function: Front-end
-
   annotations:
-
     buildversion: "1.34"
 
 spec:
-
   replicas: 3
-
   selector:
-
     matchLabels:
-
       app: App1
-
   template:
-
     metadata:
-
       labels:
-
         app: App1
-
         function: Front-end
 
     spec:
-
       containers:
-
       - name: simple-webapp
-
         image: simple-webapp
 
 ```
 
   
-
 Annotations are ideal for adding tool details, version information, or contact data without impacting how the system groups or selects objects.
-
-  
 
 ## Summary
 

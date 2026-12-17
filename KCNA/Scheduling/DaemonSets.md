@@ -4,8 +4,6 @@
 
 Welcome to this guide on DaemonSets in Kubernetes. In this tutorial, you'll learn how DaemonSets work, their common use cases, and how to create one.
 
-  
-
 DaemonSets enable you to run exactly one instance of a Pod on every node within your cluster. As your cluster scales—by adding or removing nodes—the DaemonSet automatically ensures that each node has the designated Pod running. This approach is particularly useful for deploying essential services like monitoring agents, log collectors, and networking components (for example, kube-proxy) consistently across all nodes.
 
   
@@ -16,11 +14,7 @@ While ReplicaSets ensure that a set number of Pod replicas are running across th
 
 ## Use Cases for DaemonSets
 
-  
-
 DaemonSets are primarily used in the following scenarios:
-
-  
 
 * **Monitoring and Logging:** Deploy agents responsible for system monitoring and log collection across all nodes.
 
