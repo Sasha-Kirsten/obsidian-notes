@@ -113,3 +113,41 @@
 		- Only differences are stored per container
 6) What is Docker?
 	Docker is a platform that makes containers easy to use. It wraps those Linux kernel features into simple commands.
+
+
+	- Docker CLI (docker): The command you type
+	- Docker Daemon (dockerd): Background service managing containers
+	- Docker Desktop: GUI + Linux VM (for Mac/Windows)
+	When you type docker run, the CLI sends a request to the daemon, which does the actual work.
+7) Docker Desktop vs Docker Engine
+	Docker Desktop(Mac, Windows, Linux GUI):
+	- Includes everything: CLI, daemon, GUI, Kubernetes
+	- Runs Linux containers in a lightweight VM (Mac/Windows)
+	- Free for personal use, paid for large enterprises
+	Docker Engine (Linux only):
+	- Just the daemon and CLI
+	- Runs containers natively (no VM needed)
+	- Always free and open source
+	Alternatives to Docker
+	1. Podman
+	2. Rancher Desktop
+Summary
+- Containers solve the "works on my machine" problem
+- Evolution: Bare metal -> VMs -> Containers (each solving previous problems)
+- Container images are standardized packages with everything an app needs
+- Linux Kernel features enables containers: namespaces (isolation), cgroups(limits), union FS(efficiency)
+- Docker makes these features easy to use through simple commands
+- OCI standards ensure portability - Docker images work everywhere.
+Definitions:
+- COntainer:
+- COntainer Image:
+- Docker
+- Docker Daemon:
+- Hypervisor:
+- Namespace:
+- Cgroup (Control Group)
+- Union File System:
+- OCI (Open Container Initiative)
+- Docker Desktop:
+- Docker Engine:
+- 
