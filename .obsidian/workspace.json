@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "ef395b29ddba59c7",
+            "id": "455a23f3bfc525b9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "KCNA/Scheduling/DaemonSets.md",
+                "file": "KCNA/Scheduling/Taints and Tolerations.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DaemonSets"
+              "title": "Taints and Tolerations"
             }
           }
         ],
@@ -100,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "KCNA/Scheduling/DaemonSets.md",
+                "file": "KCNA/Scheduling/Taints and Tolerations.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +119,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "KCNA/Scheduling/DaemonSets.md",
+                "file": "KCNA/Scheduling/Taints and Tolerations.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "KCNA/Scheduling/DaemonSets.md",
+                "file": "KCNA/Scheduling/Taints and Tolerations.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,8 +191,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "ef395b29ddba59c7",
+  "active": "455a23f3bfc525b9",
   "lastOpenFiles": [
+    "Docker - Introduction to Containers & How They work.md",
+    "KCNA/Scheduling/Taints and Tolerations.md",
+    "Docker",
+    "KCNA/Scheduling/DaemonSets.md",
     "KCNA/Scheduling/Configuring Kubernetes Scheduler Profiles.md",
     "KCNA/Scheduling/Resource Requirements.md",
     "KCNA/Scheduling/Labels and Selectors.md",
@@ -217,9 +221,6 @@
     "Linux/Linux for Viewing & Manipulating Files.md",
     "KCNA/Kubernetes Resources/Demo ReplicaSets.md",
     "KCNA/Kubernetes Resources/ReplicaSets.md",
-    "KCNA/Kubernetes Resources/Imperative vs Declarative.md",
-    "KCNA/Kubernetes Resources/Kubectl Apply Command.md",
-    "KCNA/Kubernetes Resources/Kubectl Explain Command.md",
     "KCNA/Cloud Native Delivery Application",
     "KCNA/Cloud Native Observatory",
     "KCNA/Cloud Native Architecture",
@@ -228,7 +229,6 @@
     "KCNA/Container Orchestration- Networking",
     "KCNA/Container Orchestration - Security",
     "KCNA/Scheduling",
-    "KCNA/Kubernetes Resources",
     "Untitled 2.canvas",
     "Untitled 1.canvas",
     "Untitled.canvas",
