@@ -1,4 +1,4 @@
-
+ 
 > Learn to update and roll back deployments in Kubernetes using YAML files and various kubectl commands.
 
 In this lesson, you'll learn how to update and roll back deployments in Kubernetes. We'll start with a deployment definition file located in the "deployment" directory. The deployment, named "myapp-deployment", runs six replicas using the NGINX image.

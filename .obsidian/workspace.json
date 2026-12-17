@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "KCNA/Kubernetes Resources/Deployments.md",
+                "file": "KCNA/Scheduling/Manual Scheduling.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Deployments"
+              "title": "Manual Scheduling"
             }
           }
         ],
@@ -100,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "KCNA/Kubernetes Resources/Deployments.md",
+                "file": "KCNA/Scheduling/Manual Scheduling.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +119,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "KCNA/Kubernetes Resources/Deployments.md",
+                "file": "KCNA/Scheduling/Manual Scheduling.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "KCNA/Kubernetes Resources/Deployments.md",
+                "file": "KCNA/Scheduling/Manual Scheduling.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -193,6 +193,10 @@
   },
   "active": "ef395b29ddba59c7",
   "lastOpenFiles": [
+    "KCNA/Kubernetes Resources/Demo Deployments Rolling Updates and Rollbacks.md",
+    "KCNA/Kubernetes Resources/Deployments Rolling Updates and Rollbacks.md",
+    "KCNA/Kubernetes Resources/Demo Deployments.md",
+    "KCNA/Kubernetes Resources/Deployments.md",
     "GIT/Git -- Fundamentals.md",
     "GIT",
     "Linux for Dotfiles & Customization.md",
@@ -207,7 +211,6 @@
     "Linux/Linux for Vi(m) Basics.md",
     "Linux/Linux for Users, Groups & Permissions.md",
     "Linux/Linux for Viewing & Manipulating Files.md",
-    "KCNA/Kubernetes Resources/Deployments.md",
     "KCNA/Kubernetes Resources/Demo ReplicaSets.md",
     "KCNA/Kubernetes Resources/ReplicaSets.md",
     "KCNA/Kubernetes Resources/Imperative vs Declarative.md",
@@ -216,9 +219,7 @@
     "KCNA/Kubernetes Resources/Pods with YAML.md",
     "KCNA/Kubernetes Resources/Demo Pods with YAML.md",
     "KCNA/Kubernetes Resources/Demo Pods.md",
-    "KCNA/Kubernetes Resources/Demo Deployments.md",
     "Linux/Linux need for Kubernetes.md",
-    "Linux/Linux.md",
     "KCNA/Cloud Native Delivery Application",
     "KCNA/Cloud Native Observatory",
     "KCNA/Cloud Native Architecture",
