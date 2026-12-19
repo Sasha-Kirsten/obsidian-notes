@@ -82,4 +82,28 @@
 		3) Start (Stopped Container)
 			Command: docker start mycontainer
 			Starts a previously stopped container. Data in the container layer persists.
-		4) 
+		4) Restart
+			Command: docker restart mycontainer
+			Equivalent to stop then start.
+		5) Difference Between Run and Start
+			##Creates New container, runs it 
+			Command: docker run nginx
+			##Starts Existing stopped container
+			Command: docker start mycontainer
+	5) Restart Policies
+		What happens when a container crashes or the Docker daemon restarts?
+		1) Setting Restart Policy
+			Command: docker run -d --restart=always nginx
+		2) Options
+			PolicyBehavior`no`Never restart (default)`on-failure`Restart only if exit code is non-zero`on-failure:3`Restart on failure, max 3 attempts`always`Always restart, including on daemon start`unless-stopped`Like always, but not if manually stopped
+		3) Practical Usage
+			##Database should always run
+			Command: docker run -d --restart=always --name postgres prostgres:16
+			##Web server should survive rebots
+			Command: docker run -d --restart-unless-stopped --name web nginx
+			##One-off job, retry on failure 
+			Command: docker run -d --restart=on-failure:5 --name worker myworker
+		4) Updating Restart Policy
+			Command: docker update --restart=always mycontainer
+
+			""Use unless-stopped for services. It restarts on crash and reboot, but respects manual stops.
