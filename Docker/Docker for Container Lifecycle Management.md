@@ -107,3 +107,108 @@
 			Command: docker update --restart=always mycontainer
 
 			""Use unless-stopped for services. It restarts on crash and reboot, but respects manual stops.
+	6) Inspecting Containers
+		1) Full Details
+			Command: docker inspect mycontainer
+			Return JSON with everything: network, mounts, config, state.
+		2) Specific Fields
+			##Get IP address
+			Command: docker inspect -f '{{.NetworkSettings.Network.bridge.IPAddress}}' mycontainer
+			##Get Status
+			Command: docker inspect -f '{{.State.Status}}' mycontainer
+			##Get environment variables
+			Command: docker inspect -f '{{.Config.Env}}' mycontainer
+		3) Resource Usage
+			##Live stats
+			Command: docker stats
+			##One-time snapshot
+			Command: docker stats --no-stream
+			Output:
+			```
+			CONTAINER ID   NAME   CPU %   MEM USAGE / LIMIT     MEM %
+			a1b2c3d4e5f6   web    0.00%   7.43MiB / 7.77GiB     0.09%
+			```
+	7) Volumes for Persistent Data
+		Container filesystem are ephemeral - when the container is removed, data is lost.
+		1) The Problem
+			##Run a container, create a file
+			Command: docker run -d --name mybox alpine sleep 3600
+			Command: docker exec mybox sh -c "echo 'important data' > /tmp/myfile.txt"
+			Command: docker exec mybox cat /tmp/myfile.txt ##Shows: important data
+			##Remove and recreate
+			Command: docker rm -f mybox
+			Command: docker run -d --name mybox alpine sleep 3600
+			Command: docker exec mybox cat /tmp/myfile.txt ##Error: No such file
+			The file is gone. Container filesystems do not survive removal.
+		2) The Solution: Volumes
+			##Create a named volume
+			Command: docker volume create mydata
+			##Use it - mount volume to /data inside container
+			docker run -d \
+			 --name mybox \
+			 -v mydata:/data \
+			 alpine sleep 3600
+			##Create a file in the mounted volume
+			Command: docker exec mybox sh -c "echo 'important data' > /data/myfile.txt"
+			##Create a file in the mounted volume
+			Command: docker exec mybox sh -c "echo 'important data' > /data/myfile.txt"
+			##Remove and recreate with same volume
+			Command: docker rm -f mybox
+			Command: docker run -d \
+						--name mybox \
+						-v mydata:/data \
+						alpine sleep 3600
+			##File survives!
+			Command: docker exec mybov cat /data/mtfile.txt ##Shows: important data
+
+			Data in volumes persists even when containers are removed.
+		2) Volume Commands
+			##List volumes
+			Command: docker volume ls
+			##Inspect volume inspect mydata
+			##Remove a volume
+			Command: docker volume rm mydata
+			##Remove unused volumes
+			Command: docker volumes prune
+		3) Bind Mounts (Host Directory)
+			##Mount current directory into container
+			Command: docker run -it \
+						-v $(pwd):/app \
+						--name dev \
+						ubuntu:24.04 bash
+			- Changes on how appear in container
+			- Changes in container appear on host
+			- Useful for development (edit on host, run in container)
+		4) Volume vs Bind Mount
+			FeatureVolumeBind MountManaged byDockerYouLocationDocker’s data directoryAnywhere on hostBackup`docker volume` commandsNormal file toolsUse casePersistent data (DBs)Development, config
+	8) Cleanup Commands
+		1) Remove Stopped Containers
+			##Single container
+			Command: docker rm mycontainer
+			##All stopped containers
+			Command: docker container prune
+		2) Remove Images
+			##Single image
+			Command: docker rmi nginx:1.28
+			##Unused images
+			Command: docker image prune
+			##All unused images (not just dangling)
+			Command: docker image prune -a
+		3) Remove Volumes
+			##Single volume
+			Command: docker volume prune
+			##Unused volumes
+			Command: docker volume prune
+		4) Remove Everything
+			##All unused data (careful!)
+			Command: docker system prune
+			##Including volumes and all images (very careful!)
+			Command: docker system prune -a --volumes
+		5) Disk Usage
+			Command: docker system df
+			Output:
+			TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+			Images          5         2         2.15GB    1.2GB (55%)
+			Containers      3         1         62B       62B (100%)
+			Local Volumes   2         1         100MB     50MB (50%)
+			
