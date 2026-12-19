@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Docker for Container Lifecycle Management.md",
+                "file": "Docker/Docker for Container Lifecycle Management.md",
                 "mode": "source",
                 "source": false
               },
@@ -84,8 +84,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "37f3a3c6d321727a",
@@ -188,14 +187,13 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false,
-      "github-sync:Sync with Remote": false
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "922438b0c7624f7a",
+  "active": "9eb5e360c30b841f",
   "lastOpenFiles": [
     "Docker/Docker for Installation & First Step.md",
-    "Docker for Container Lifecycle Management.md",
+    "Docker/Docker for Container Lifecycle Management.md",
     "Docker/Docker - Introduction to Containers & How They work.md",
     "KCNA/Scheduling/Node Affinity.md",
     "KCNA/Scheduling/Taints and Tolerations.md",
