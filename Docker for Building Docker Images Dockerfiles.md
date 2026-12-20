@@ -59,7 +59,7 @@
 		RUN apt-get update && \
 		    apt-get install -y curl && \
 		    apt-get clean
-	1) Bundling Dependencies 
+	3) Bundling Dependencies 
 		Containers must include everything the application needs.
 		Unlike your laptop, a container image starts minimal - if you need it, you must install it.
 		Try it: See what happens when a dependency is missing.
@@ -79,7 +79,7 @@
 					curl https://example.com
 					"
 		This succeeds. The lesson:containers bundle all dependencies explicitly. Nothing is assumed to exist.
-	2) COPY - Copy Files
+	4) COPY - Copy Files
 		Copy files from build context into the image.
 		##Copy single file
 		COPY start /app/
@@ -89,4 +89,80 @@
 		COPY config json data.json /app/
 		##Copy with a different name
 		COPY config.prod.json /app/config.json
-					
+	5) WORKDIR - Set Working Directory
+		Sets the working directory for subsequent instructions.
+		Command: 
+		```
+		WORKDIR /app
+		##Now these happen in /app
+		COPY . .
+		RUN chmod +x start
+		CMD ["./start"]
+		```
+		Better than RUN cd /app because it persists.
+	6) ENV - Environment Variables
+		Set environment variables available at runtime.
+		```
+		ENV APP_NEW=production
+		ENV PORT=8080
+		ENV LOG_LEVEL=info
+		```
+	7) EXPOSE - Document Ports
+		Documents which ports the application uses. Does not actually publish them.
+		```
+		EXPOSE 8080
+		EXPOSE 443
+		```
+		You still need -p when running:
+		Command: docker run -p 8080:8080 myapp
+	8) CMD - Default Command
+		The command to run when a container starts.
+		```
+		##Exec form (preferred)
+		CMD ["./start"]
+		##Shell form
+		CMD ./start
+		```
+		Can be overridden at runtime:
+		Command: docker run myapp ./other-script
+	9) ENTRYPOINT - Fixed Command
+		Like CMD, but harder to override. Good for containers that should always run a specific executable.
+		Example: A backup tool container.
+		Create backup:
+		```
+		#!/bin/bash
+		case "$1" in
+			create) echo "Creating backup...";;
+			restore) echo "Restoring from backup...";;
+			list) echo "Listing backups...";;
+			*) echo "Usage: backup {create|restore|list}";;
+		esac
+		```
+		Create Dockerfile:
+		```
+		FROM ubuntu:24.04
+		WORKDIR /app
+		COPY backup
+		RUN chmod +x backup
+		ENTRYPOINT ["./backup"]
+		CMD ["list"]
+		```
+		Command: docker build -t backup:1.0.0 .
+		Command: docker run backup:1.0.0         ##Runs: ./backup list
+		Command: docker run backup:1.0.0 create.  ##Runs: ./backup create
+		Command: docker run backup: 1.0.0 restore   ##Runs: ./backup restore
+
+		The container IS the backup command. Arguements you pass become arguments to the entrypoint.
+		To get a shell, you must override the entrypoint:
+		Command: docker run backup:1.0.0 bash
+		Command: docker run --entrypoint bash backup:1.0.0  
+		Command: docker run -it --entrypoint bash backup:1.0.0
+
+		Rule of thumb: Use CMD for most applications.
+		Use ENTRYPOINT when the container IS the command.
+4) Understanding Layers and Caching
+	Each instructions create a layer. Docker caches layers to speed up builds.
+	1) How Caching works
+		```
+		
+		```
