@@ -164,5 +164,96 @@
 	Each instructions create a layer. Docker caches layers to speed up builds.
 	1) How Caching works
 		```
-		
+		FROM ubuntu:24.04            ##Layer 1
+		RUN apt-get update           ##Layer 2
+		RUN apt-get install -y curl  ##Layer 3
+		WORKDIR /app                 ##Layer 4
+		COPY . .                     ##Layer 5
+		CMD ["./start"]              ##Layer 6
 		```
+	2) Cache Invalidation
+		When a layer changes, all subsequent layers rebuild.
+		```
+			##Bad: Any code change reinstalls packages
+			COPY . .
+			RUN apt-get update && apt-get install -y curl jq
+			
+			##Good: Packages install early, only reinstalls when Docker
+			RUN apt-get update && apy-get install -y curl jq
+			COPY . .
+		```
+		"Order your Dockerfile from least frequently changed to most frequently changed."
+	1) Viewing Layers
+		Command: docker history myapp:1.0.0
+		Output:
+		```
+IMAGE          CREATED        CREATED BY                                      SIZE
+a1b2c3d4e5f6   2 minutes ago  CMD ["./start"]                                 0B
+b2c3d4e5f6g7   2 minutes ago  COPY . .                                        1.5kB
+c3d4e5f6g7h8   5 minutes ago  RUN apt-get install -y curl jq                  15MB
+...
+		```
+5) The Build Context
+	When you run docker build, Docker sends the build context (the directory you specify) to the Daemon.
+	```
+	docker build -t myapp .
+	##                    ^ build context is current directory 
+	```
+	1) .dockerignore
+		Exclude files from the build context with .dockerignore:
+		```
+		##.dockerignore
+		.git/
+		*.log
+		.env
+		Dockerfile
+		.dockerignore
+		*.swp
+		*~
+		```
+		Why it matters:
+		- Faster builds (less data to send)
+		- Smaller images (excluded files cannot be COPYed)
+		- Security (do not accidentally include secrets)
+6) Practical Example
+	Bash Application with Dependencies
+	```
+	FROM ubuntu:24.04
+	##Install dependencies
+	RUN apt-get update && \
+		apt-get install -y --no-install-recommends curl jq && \
+		rm -rf /var/lib/apt/lists/*
+	WORKDIR /app
+	##Copy scripts
+	COPY start process .
+	RUN chmod +x start process
+	CMD ["./start"]
+	```
+	This pattern works for most shelled-based applications:
+	1. Start with ubuntu (or another base)
+	2. Install system packages you need
+	3. Copy your scripts
+	4. Make them executable
+	5. Set the default command
+7) Building and Tagging
+	1) Basic Build
+		Command: docker build -t myapp .
+	2) With Specific Tag
+		Command: docker build -t myapp:1.0.0 .
+		Command: docker build -t myapp:latest .
+	3) Multiple Tags
+		Command: docker build -t myapp:1.0.0 -t myapp:latest .
+	4) Specify Dockerfile Location
+		Command: docker build -f Dockerfile.prod -t myapp:prod .
+	5) Build Arguments
+		Pass variables at build time:
+		```
+		ARG UBUNTU_VERSION=24.04
+		FROM ubuntu:${UBUNTU_VERSION}
+		ARG APP_VERSION=1.0.0
+		ENV APP_VERSION=£{APP_VERSION}
+		```
+	6) No Cache
+		Force rebuild all layers:
+		Command: docker build --no-cache -t myapp .
+		
