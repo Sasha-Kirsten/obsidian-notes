@@ -256,4 +256,52 @@ c3d4e5f6g7h8   5 minutes ago  RUN apt-get install -y curl jq                  15
 	6) No Cache
 		Force rebuild all layers:
 		Command: docker build --no-cache -t myapp .
-		
+8) Tagging Best Practices
+	1) Use Semantic Versioning
+		Command: docker build -t myapp:1.0.0 .  ## Points to latest 1.0.0
+		Command: docker build -t myapp:1 .        ## Points to latest 1.x.x
+	2) Include Git Commit
+		Command: docker build -t myapp:$(git revp-parse --short HEAD) .
+	3) Never Rely on Latest
+		##Bad: What version is this?
+		Command: docker pull myapp:latest
+		##Good: Explicit version
+		Command: docker pull myapp:1.2.3
+	4) Tag for Registries
+		##For Docker Hub
+		Command: docker build -t username/myapp:1.0.0 .
+		##For other registries
+		Command: docker build -t ghcr.io/username/myapp:1.0.0 .
+		Command: docker build -t regsitry.example.com/myapp:1.0.0 .
+9) Pushing to GitHub Container Regsitry
+	GitHub Container Registry (ghcr.io) lets you store container images alongside your code.
+	1) Create a Personal Access Token
+		1. Go to GitHub -> Settings -> Developer settings -> Personal access tokens -> Tokens (classic)
+		2. Click "Generate new token (classic)"
+		3. Select scopes:
+			- write:packages (upload and download images)
+			- delete:packages (optional, to remove images)
+		4. Copy the token
+	2) Login to ghcr.io
+		##Store your token (do not commit this!)
+		Command: export=ghp_xxxxxxxxxxx
+		##Login
+		Command: echo $CR_PAT | docker login ghcr.io -u YOUR_GITHUB_USERNAME --password-stdin 
+		Command: echo $CR_PAT | docker login ghcr.io -u SashaKirsten --password-stdin
+		Output: Login Succeeded
+	3) Tag and Push
+		Image format: ghcr.io/OWNER/IMAGE_NAME:TAG
+		##Tag your local image for ghcr.io
+		Command: docker tag backup:1.0.0 ghcr.io/yourusername/backup:1.0.0
+		##Push to registry 
+		Command: docker push ghcr.io/yourusername/backup:1.0.0
+	4) Build and Push
+		Command: docker build -t ghcr.io/yourusername/backup:1.0.0 .
+		Command: docker push ghcr.io/yourusername/backup:1.0.0 
+	5) Verify Your Image
+		##Pull your image on another machine
+		Command: docker pull ghcr.io/yourusername/backup:1.0.0
+		##Run it
+		Command: docker run ghcr.io/yourusername/backup:1.0.0 create
+	"Push to ghcr.io to share images with your team or deploy from CI/CD."
+10) Dockerfile Instructions Reference
