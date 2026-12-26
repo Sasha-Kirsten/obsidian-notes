@@ -1,14 +1,6 @@
 
 
-Failed
-
-Answers
-
-When using the kubelet alone, without involving other Kubernetes control plane components, it is possible to create replicas, deployments, or services.
-
-False
-
-
+Scheduling
 
 | Failed                                                                                                                                                            | Answers                                                                                       |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |

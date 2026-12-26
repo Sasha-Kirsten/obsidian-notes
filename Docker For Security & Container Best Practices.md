@@ -229,4 +229,65 @@ cat << EOF
 EOF
 ```
 2) Step 2: Create the Dockerfile
+	```
+	#Stage 1: Generate Static HTML
+	FROM ubuntu:24.04 AS builder
 	
+	WORKDIR /build
+	COPY generate-page .
+	RUN chmod +x generate-page && ./generate-page > index.html
+	
+	#Stage 2: Production nginx (unprilvilged -runs as non-root)
+	FROM nginxinc/nginx-unprivilged:1.28
+	
+	#Labels 
+	LABEL org.opencontainers.image.source="https://github.com=/user/repo"
+	LABEL org.opencontainers.image.version="1.0.0"
+	
+	#Copy generated HTML
+	COPY --from=builder /build/index.html /usr/share/nginx/html/index.html
+	
+	#Document port (unprivileged nginx uses 8080)
+	EXPOSE 8080
+	
+	#Health check
+	HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 
+	CMD curl -f https://localhost:8080/ || exit 1
+	```
+	The nginxinc/nginx-unprivilged image:
+	- Runs as UID 101 (nginx) by default
+	- Listens on port 8080 (non-root can not bind to ports below 1024)
+	- Has proper directory permissions pre-configured
+  3) Step 3: Create .dockerignore
+	  ```
+	  .git
+	  *.md
+	  Dockerfile
+	  .dockerignore
+	  ```
+  4) Step: Build and Run
+	  ```
+	  #Build 
+	  docker build -t status-server:1.0.0 .
+	  
+	  #Run (unprivilged nginx uses port 8080)
+	  docker run -d -p 8080:8080 --name status status-server:1.0.0
+	  
+	  #Test 
+	  curl localhost:8080
+	  
+	  #Check health (wait 30+ seconds)
+	  docker ps
+	  
+	  #Verify non-root
+	  docker exec status whoami
+	  #Output:nginx
+	  
+	  #Cleanup
+	  docker rm -f status
+	  ```
+Summary:
+- Run as non-root: Create a user with useradd, switch with USER
+- Multi-stage builds: Separate build dependencies from runtime.
+- Choose minimal base images: slim, alpine or distroless
+- 
