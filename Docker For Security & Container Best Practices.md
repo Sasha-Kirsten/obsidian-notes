@@ -167,3 +167,66 @@ docker rm -f safe-nginx
 		- Database connection strings with passwords
 		"Treat your image as public. If it leaked, would you be compromised?"
 
+6) Health Checks
+	Health Checks let Docker know if your container is healthy. Essential for production. 
+	1) Adding a Health Check to nginx
+		```
+		FROM nginx:1.28
+		#Install curl for health checks
+		RUN apt-get && apt-get install -y --no-installs-recommends curl && rm -rf /var/lib/apt/lists/*
+		
+		HEALTHCHECK --interval=30s --timeouts=3s --start-period=5s --retries=3 CMD curl -f http://localhost/ || exit 1
+		EXPOSE 80
+		```
+	2) Options
+		- --interval: Time between checks (default 30s)
+		- --timeout: Max time for check to complete
+		- --start-period: Grace period for startup
+		- --retries: Failures before making unhealthy
+	3) Try It
+		```
+		#Build 
+		docker build -t healthy-nginx:1.0.0 .
+		#Run
+		docker run -d -p 8080:80 --name web healthy-nginx:1.0.0
+		
+		#Note: This example runs as root for simplicity.
+		#Sections 5.8 shows the complete production setup with non-root.
+		#Check health status (wait 30+ seconds)
+		docker ps
+		#STATUS column shows: healthy, unhealthy, or starting
+		#Detailed health info
+		docker inspect --format='{{.State.Health.Status}}' web
+		#Cleanup
+		docker rm -f web
+		```
+7) Putting it All together
+	Let's combine everything into a production-ready image:bash generates HTML, nginx serves it, with non-root user and health check.
+	1)Step 1: Create the Generator Script 
+	Create generate-page:
+```
+#!/bin/bash
+# Generate a status page with system info
+
+cat << EOF
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Server Status</title>
+  <style>
+    body { font-family: sans-serif; margin: 40px; }
+    .status { color: green; }
+  </style>
+</head>
+<body>
+  <h1>Server Status</h1>
+  <p class="status">Online</p>
+  <p>Built: $(date)</p>
+  <p>Build Host: $(hostname)</p>
+</body>
+</html>
+EOF
+```
+2) Step 2: Create the Dockerfile
+	
