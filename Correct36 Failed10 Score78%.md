@@ -55,3 +55,23 @@ Total 97. Correct 68. Failed 29. Score 70%
 | Which of the following statements is true about using KubeConfig in kubectl?                                                                                            | KubeConfig is a file that contains Kubernetes configuration information.                    |
 | What is the kubectl command to use a kubeconfig file other than the default one?                                                                                        | kubectl config view --kubeconfig=my-config                                                  |
 | Can you create or view users directly within a Kubernetes cluster?                                                                                                      | No, Kubernetes does not support creating or viewing users within the cluster.               |
+Storage
+
+| Failed                                                                                                                                            | Answers                                                              |
+| ------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| What command is used to list the created volumes in Kubernetes?                                                                                   | kubectl get persistentvolume                                         |
+| What are the different access modes available for a volume in Kubernetes?                                                                         | readonlymany, readwriteonce, readwritemany                           |
+| Which of the following fields can be used in the pod definition file to configure an AWS Elastic Block Store volume as the storage or the volume? | awsElasticBlockStore                                                 |
+| What is the role of storage drivers in the Container Storage Interface (CSI) standard?                                                            | To implement the set of remote procedure calls defined by CSI        |
+| What happens when you run a container based on a Docker image using the docker run command?                                                       | A new writeable layer is created on top of the existing image layer. |
+| Which section of the pod definition file is used to mount the created volume to a specific storage solution in the host?                          | hostPath                                                             |
+| What is the purpose of Docker's writable layer?                                                                                                   | To store data created by the container                               |
+| What are two types of mounts available in Docker?                                                                                                 | Volume and bind mounting                                             |
+| Which command is used to create a volume in Docker?                                                                                               | docker volume create                                                 |
+| What is the purpose of Docker storage drivers?                                                                                                    | To enable the layered architecture of Docker images                  |
+| What is the name of the mechanism used by Docker to create a copy of a modified file in the read-write layer of a container?                      | Copy on Write                                                        |
+| In which folder does Docker store data files related to images and containers?                                                                    | /var/lib/docker                                                      |
+| Which option is used to mount a volume in read-write mode inside a Docker container?                                                              | -v                                                                   |
+| When multiple containers are created using the same Docker image, which layer is shared by all containers?                                        | The image layer                                                      |
+| What command should you run to delete a persistent volume claim?                                                                                  | kubectl delete persistentvolumeclaim <claim-name\>                   |
+
