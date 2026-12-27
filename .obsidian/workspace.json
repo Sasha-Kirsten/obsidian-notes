@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "KCNA/Container Orchestration- Networking/DNS in Kubernetes.md",
+                "file": "KCNA/Container Orchestration- Networking/Pod Networking.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DNS in Kubernetes"
+              "title": "Pod Networking"
             }
           }
         ],
@@ -84,7 +84,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "37f3a3c6d321727a",
@@ -231,6 +232,8 @@
   },
   "active": "97211aad3f8d60fd",
   "lastOpenFiles": [
+    "KCNA/Container Orchestration- Networking/Ingress.md",
+    "KCNA/Container Orchestration- Networking/DNS in Kubernetes.md",
     "KCNA/Container Orchestration- Networking/CNI in Kubernetes.md",
     "KCNA/Container Orchestration- Networking/Cluster Networking.md",
     "Docker For Security & Container Best Practices.md",
@@ -257,8 +260,6 @@
     "Linux for Dotfiles & Customization.md",
     "Linux/Linux for Tmux.md",
     "Linux/Linux for SSH.md",
-    "Linux/Linux for Processes.md",
-    "Linux for Processes.md",
     "KCNA/Cloud Native Delivery Application",
     "KCNA/Cloud Native Observatory",
     "KCNA/Cloud Native Architecture",

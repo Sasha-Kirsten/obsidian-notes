@@ -110,10 +110,10 @@ Welcome to NGINX!
 
 Important considerations
 
-| Topic | Notes |
-| - | - |
-| Default behavior | Service A records exist by default; pod records usually disabled to reduce DNS load. |
-| Cluster domain | Default is `cluster.local`; it can be changed during cluster creation. |
+| Topic                     | Notes                                                                                                                   |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Default behavior          | Service A records exist by default; pod records usually disabled to reduce DNS load.                                    |
+| Cluster domain            | Default is `cluster.local`; it can be changed during cluster creation.                                                  |
 | Use cases for pod records | Direct pod addressing can be useful for debugging but is not a replacement for Services or DNS-based service discovery. |
 
 Enabling pod DNS records increases the number of DNS entries and can add load to the DNS server. Only enable pod records when you have a clear need (for example, debugging or specific legacy workflows).
