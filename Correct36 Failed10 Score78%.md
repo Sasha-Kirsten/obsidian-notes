@@ -75,3 +75,25 @@ Storage
 | When multiple containers are created using the same Docker image, which layer is shared by all containers?                                        | The image layer                                                      |
 | What command should you run to delete a persistent volume claim?                                                                                  | kubectl delete persistentvolumeclaim <claim-name\>                   |
 
+Cloud Native Observability 
+
+  
+Total 49 Correct 35. Failed 14. Score 71%
+
+| Failed                                                                                                                       | Answers                                                                     |
+| ---------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| Given the following SLI and SLO examples, what does the SLO value represent?                                                 | The maximum allowable latency                                               |
+| How many spans are in the following request?                                                                                 | 4                                                                           |
+| What is one of the key benefits of observability in dynamic environments?                                                    | Actionable outputs from unexpected scenarios                                |
+| What is Prometheus capable of doing in terms of data collection?                                                             | Collecting data from multiple data centers                                  |
+| Which of the following monitoring systems rely on a push-based model for data collection, as mentioned in the given content? | Logstash and Graphite                                                       |
+| Which of the following is a benefit of a pull-based monitoring system, as mentioned in the given content?                    | Centralized management of target configurations                             |
+| What is the purpose of the HTTP server component in Prometheus?                                                              | Allowing retrieval of stored metric data                                    |
+| What are the four pieces of information typically included in metrics?                                                       | Metric Name, value, timestamp, and dimensions                               |
+| What is the primary purpose of Prometheus, an open-source monitoring tool?                                                   | To collect metric data and provide tools for data visualization             |
+| What are the essential components of a log entry in a system or application? (Select all that apply)                         | The timestamp of when the log occurred,A message containing information     |
+| What is the primary purpose of an SLO (Service Level Objective) in the context of service reliability?                       | To quantify the reliability of a product to a customer.                     |
+| Which of the following statements accurately describes the purpose of logs in a system or application?                       | Logs are historical records that capture information about specific events. |
+| Which monitoring tools utilize a pull-based model for data collection, similar to Prometheus?                                | Zabbix and Nagios                                                           |
+| How can you expose custom application metrics to Prometheus for tracking?                                                    | Utilize Prometheus client libraries                                         |
+|                                                                                                                              |                                                                             |
