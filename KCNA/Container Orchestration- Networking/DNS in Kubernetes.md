@@ -19,7 +19,6 @@ If you're new to DNS, make sure you understand:
 ![A presentation slide titled "Prerequisites" on a dark blue background showing four rounded white bars listing DNS, Host/NS lookup (dig utility), Record Types – A/CNAME, and Domain Name Hierarchy. The slide includes a small copyright credit to KodeKloud in the corner.](https://mintcdn.com/kodekloud-c4ac6d9a/pXrdl7vTZCGrBGHr/images/Certified-Kubernetes-Administrator-CKA/Networking/DNS-in-kubernetes/prerequisites-dns-dig-records-domain-hierarchy.jpg?fit=max\&auto=format\&n=pXrdl7vTZCGrBGHr\&q=85\&s=3148c669f561788add9df1f305ceeb53)
 
 Overview
-
 * Kubernetes typically deploys an in-cluster DNS server (CoreDNS) to provide name resolution for pods and services.
 * This lesson focuses on the naming conventions used by Kubernetes objects, how service records are created, optional pod records, and common ways one pod reaches another.
 * We assume a working 3-node cluster (each node has an externally managed hostname and IP). External DNS management for nodes is outside the scope of this lesson.
