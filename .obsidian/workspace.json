@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "KCNA/Container Orchestration- Networking/Pod Networking.md",
+                "file": "Docker/Docker For Security & Container Best Practices.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Pod Networking"
+              "title": "Docker For Security & Container Best Practices"
             }
           }
         ],
@@ -210,7 +213,10 @@
                   "state": {
                     "file": "Correct36 Failed10 Score78%.md",
                     "mode": "source",
-                    "source": false
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "Correct36 Failed10 Score78%"
@@ -229,14 +235,15 @@
       }
     ]
   },
-  "active": "97211aad3f8d60fd",
+  "active": "9eb5e360c30b841f",
   "lastOpenFiles": [
+    "KCNA/Container Orchestration- Networking/Pod Networking.md",
+    "Correct36 Failed10 Score78%.md",
     "KCNA/Container Orchestration- Networking/Ingress.md",
     "KCNA/Container Orchestration- Networking/DNS in Kubernetes.md",
     "KCNA/Container Orchestration- Networking/CNI in Kubernetes.md",
     "KCNA/Container Orchestration- Networking/Cluster Networking.md",
-    "Docker For Security & Container Best Practices.md",
-    "Correct36 Failed10 Score78%.md",
+    "Docker/Docker For Security & Container Best Practices.md",
     "Untitled.md",
     "Docker/Docker for Building Docker Images Dockerfiles.md",
     "Docker/Docker for Container Lifecycle Management.md",
@@ -258,7 +265,6 @@
     "GIT",
     "Linux for Dotfiles & Customization.md",
     "Linux/Linux for Tmux.md",
-    "Linux/Linux for SSH.md",
     "KCNA/Cloud Native Delivery Application",
     "KCNA/Cloud Native Observatory",
     "KCNA/Cloud Native Architecture",

@@ -290,4 +290,10 @@ Summary:
 - Run as non-root: Create a user with useradd, switch with USER
 - Multi-stage builds: Separate build dependencies from runtime.
 - Choose minimal base images: slim, alpine or distroless
+- Scan for vulnerabilities: Use Docker Scout or Trivy
+- Never include secrets: Inject at runtime, not build time
+- Add health checks: Let Docker monitor container health
+- Pin versions: Base images, packages, and dependencies
+- Use .dockerignore: Exclude unnecessary files from build.
+Definitions:
 - 
