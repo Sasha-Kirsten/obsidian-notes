@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Docker/Docker For Security & Container Best Practices.md",
+                "file": "Docker for Docker Compose.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Docker For Security & Container Best Practices"
+              "title": "Docker for Docker Compose"
             }
           }
         ],
@@ -87,7 +87,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "37f3a3c6d321727a",
@@ -235,15 +236,16 @@
       }
     ]
   },
-  "active": "9eb5e360c30b841f",
+  "active": "97211aad3f8d60fd",
   "lastOpenFiles": [
+    "Docker/Docker For Security & Container Best Practices.md",
+    "Docker for Docker Compose.md",
     "KCNA/Container Orchestration- Networking/Pod Networking.md",
     "Correct36 Failed10 Score78%.md",
     "KCNA/Container Orchestration- Networking/Ingress.md",
     "KCNA/Container Orchestration- Networking/DNS in Kubernetes.md",
     "KCNA/Container Orchestration- Networking/CNI in Kubernetes.md",
     "KCNA/Container Orchestration- Networking/Cluster Networking.md",
-    "Docker/Docker For Security & Container Best Practices.md",
     "Untitled.md",
     "Docker/Docker for Building Docker Images Dockerfiles.md",
     "Docker/Docker for Container Lifecycle Management.md",
@@ -264,7 +266,6 @@
     "GIT/Git -- Fundamentals.md",
     "GIT",
     "Linux for Dotfiles & Customization.md",
-    "Linux/Linux for Tmux.md",
     "KCNA/Cloud Native Delivery Application",
     "KCNA/Cloud Native Observatory",
     "KCNA/Cloud Native Architecture",
